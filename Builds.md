@@ -1,0 +1,1 @@
+Master: [![Build Status](https://travis-ci.org/ARMmaster17/HiveOS.svg)](https://travis-ci.org/ARMmaster17/HiveOS)
